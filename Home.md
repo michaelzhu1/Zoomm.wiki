@@ -14,4 +14,4 @@ Welcome to the Zoomm wiki!
 
 +[Component Hierarchy]
 
-+[Wireframes]
++[Wireframes](https://github.com/michaelzhu1/Zoomm/wiki/Wireframes)
