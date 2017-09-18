@@ -1,7 +1,8 @@
 # Database Schema
 
 ### users
-
+```ruby
+```
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
