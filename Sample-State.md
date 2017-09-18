@@ -23,6 +23,8 @@
         author_id: 105,
       }
     },
+    player: {
+    },
     users: {
       11: {
         id: 11,
