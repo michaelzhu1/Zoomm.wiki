@@ -1,17 +1,17 @@
 Welcome to the Zoomm wiki!
 
-#Zoomm Proposal 
+# Zoomm Proposal 
 
 [Zoomm Heroku]()
 
-+[MVP List](https://github.com/michaelzhu1/Zoomm/wiki/Minimum-Viable-Product)
+[MVP List](https://github.com/michaelzhu1/Zoomm/wiki/Minimum-Viable-Product)
 
-+[Schema](https://github.com/michaelzhu1/Zoomm/wiki/Database-Schema)
+[Schema](https://github.com/michaelzhu1/Zoomm/wiki/Database-Schema)
 
-+[Routes]
+[Routes]
 
-+[Sample State]
+[Sample State]
 
-+[Component Hierarchy]
+[Component Hierarchy]
 
-+[Wireframes](https://github.com/michaelzhu1/Zoomm/wiki/Wireframes)
+[Wireframes](https://github.com/michaelzhu1/Zoomm/wiki/Wireframes)
