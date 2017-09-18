@@ -17,13 +17,13 @@
 
 
 
-### images
+### photos
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key          |
-| img_title       | string    | not null                       |
-| img_description | text      |                                |
+| photo_title       | string    | not null                       |
+| photo_description | text      |                                |
 | author_id       | integer   | not null, indexed, foreign key |
 | created_at       | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
@@ -35,7 +35,7 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
-| img_id      | integer   | not null, indexed, foreign key |
+| photo_id      | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 |             |           |                                |
