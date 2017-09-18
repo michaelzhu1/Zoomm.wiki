@@ -8,7 +8,7 @@ Welcome to the Zoomm wiki!
 
 [Schema](https://github.com/michaelzhu1/Zoomm/wiki/Database-Schema)
 
-[Routes]
+[Routes](https://github.com/michaelzhu1/Zoomm/wiki/Routes)
 
 [Sample State](https://github.com/michaelzhu1/Zoomm/wiki/Sample-State)
 
