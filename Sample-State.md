@@ -63,3 +63,5 @@
   }
 }
 ```
+
+By default, no user is signed in. Thus session should return a null currentUser, and an empty array of errors.
