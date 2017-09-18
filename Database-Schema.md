@@ -1,8 +1,7 @@
 # Database Schema
 
 ### users
-```ruby
-```
+
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -24,7 +23,7 @@
 | img_title       | string    | not null                       |
 | img_description | text      |                                |
 | author_id       | integer   | not null, indexed, foreign key |
-| create_at       | datetime  | not null                       |
+| created_at       | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
 
@@ -40,6 +39,20 @@
 |             |           |                                |
 
 
+### comments
+```ruby
+validates :body, presence: true
+```
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| body        | string    | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
+
 ### follows
 validates :follower, uniqueness: { scope : :followee}
 
@@ -50,11 +63,11 @@ belongs_to :followee,
 belongs_to :follower,
   class_name: :User 
 ```
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| followee_id | integer   | not null              |
-| follower_id | integer   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name | data type | details                  |
+|-------------|-----------|-----------------------   |
+| id          | integer   | not null, primary key    |
+| followee_id | integer   | not null, indexed, unique|
+| follower_id | integer   | not null, indexed, unique|
+| created_at  | datetime  | not null                 |
+| updated_at  | datetime  | not null                 |
 
