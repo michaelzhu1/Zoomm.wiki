@@ -8,7 +8,8 @@
 | username        | string    | not null, indexed         |
 | email           | string    | not null, indexed, unique |
 | bio             | text      |                           |
-| profile_img_url | string    | not null, indexed, unique |
+| profile_img_url | string    |                           |
+| cover_img_url   | string    |                           |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
