@@ -41,3 +41,12 @@ Zoomm, a 500px clone, is a photo sharing web application that allows users to pu
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. Production README
+
+***
+## **Bonus**
+
+### 8. Likes
+
+### 9. Comments
+
+### 10. 
