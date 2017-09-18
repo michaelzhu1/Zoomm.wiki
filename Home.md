@@ -12,6 +12,6 @@ Welcome to the Zoomm wiki!
 
 [Sample State](https://github.com/michaelzhu1/Zoomm/wiki/Sample-State)
 
-[Component Hierarchy]
+[Component Hierarchy](https://github.com/michaelzhu1/Zoomm/wiki/Component-Hierarchy)
 
 [Wireframes](https://github.com/michaelzhu1/Zoomm/wiki/Wireframes)
