@@ -7,7 +7,8 @@
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed         |
 | email           | string    | not null, indexed, unique |
-| img_url         | string    | not null, indexed, unique |
+| bio             | text      |                           |
+| profile_img_url | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
@@ -40,9 +41,7 @@
 
 
 ### comments
-```ruby
-validates :body, presence: true
-```
+
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -54,19 +53,11 @@ validates :body, presence: true
 
 
 ### follows
-validates :follower, uniqueness: { scope : :followee}
 
-```ruby
-belongs_to :followee,
-  class_name: :User 
-
-belongs_to :follower,
-  class_name: :User 
-```
 | column name | data type | details                  |
 |-------------|-----------|-----------------------   |
 | id          | integer   | not null, primary key    |
-| followee_id | integer   | not null, indexed, unique|
+| following_id | integer   | not null, indexed, unique|
 | follower_id | integer   | not null, indexed, unique|
 | created_at  | datetime  | not null                 |
 | updated_at  | datetime  | not null                 |
