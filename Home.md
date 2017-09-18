@@ -10,7 +10,7 @@ Welcome to the Zoomm wiki!
 
 [Routes]
 
-[Sample State]
+[Sample State](https://github.com/michaelzhu1/Zoomm/wiki/Sample-State)
 
 [Component Hierarchy]
 
