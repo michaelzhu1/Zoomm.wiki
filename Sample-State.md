@@ -24,6 +24,8 @@
       }
     },
     player: {
+      id: 1,
+      video_url: "coolvideoonline.com"
     },
     users: {
       11: {
