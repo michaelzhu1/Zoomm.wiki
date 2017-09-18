@@ -4,7 +4,7 @@ Welcome to the Zoomm wiki!
 
 [Zoomm Heroku]()
 
-+[MVP List]
++[MVP List](https://github.com/michaelzhu1/Zoomm/wiki/Minimum-Viable-Product)
 
 +[Schema](https://github.com/michaelzhu1/Zoomm/wiki/Database-Schema)
 
