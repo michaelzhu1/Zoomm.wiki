@@ -20,5 +20,11 @@
 
 ***
 ## Frontend Routes
-
+* `/login`
+* `/signup`
+* `/feed` - photo feed
+* `/users/:userId` - user profile
+* `/photos/new` - create a chirp
+* `/photos/photoId` - show photo
+* `/photos/:photoId/edit` - update a photo
 
