@@ -23,10 +23,6 @@
         author_id: 105,
       }
     },
-    player: {
-      id: 1,
-      video_url: "coolvideoonline.com"
-    },
     users: {
       11: {
         id: 11,
