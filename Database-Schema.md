@@ -28,6 +28,18 @@
 | created_at       | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
+### follows
+
+| column name | data type | details                  |
+|-------------|-----------|-----------------------   |
+| id          | integer   | not null, primary key    |
+| following_id | integer   | not null, indexed, unique|
+| follower_id | integer   | not null, indexed, unique|
+| created_at  | datetime  | not null                 |
+| updated_at  | datetime  | not null                 |
+
+***
+## **BONUS**
 
 ### likes
 
@@ -53,13 +65,5 @@
 
 
 
-### follows
 
-| column name | data type | details                  |
-|-------------|-----------|-----------------------   |
-| id          | integer   | not null, primary key    |
-| following_id | integer   | not null, indexed, unique|
-| follower_id | integer   | not null, indexed, unique|
-| created_at  | datetime  | not null                 |
-| updated_at  | datetime  | not null                 |
 
