@@ -5,7 +5,7 @@ Welcome to the Zoomm wiki!
 Zoomm, a 500px clone, is a photo sharing web application that allows users to publicly share their best photos in the elite photographer community.
 >
 
-* [Zoomm Heroku]()
+* [Zoomm Heroku](https://zoomm.herokuapp.com/)
 
 * [MVP List](https://github.com/michaelzhu1/Zoomm/wiki/Minimum-Viable-Product)
 
